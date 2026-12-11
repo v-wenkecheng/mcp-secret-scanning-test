@@ -1,0 +1,1 @@
+# mcp-secret-scanning-test
